@@ -1,0 +1,74 @@
+body {   
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background-color: #ffffff;
+  padding: 40px;
+  box-shadow: 0 0 10px rgb(255, 0, 0);
+  border-radius: 8px;
+  width: 300px;
+  box-sizing: border-box;
+  transition: transform 0.2s ease;
+}
+
+.login-box:hover {
+  transform: scale(1.02);
+}
+
+.login-box h2 {
+  margin-bottom: 24px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px;
+  border: 1px solid #cccaca;
+  border-radius: 4px;
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.login-box input[type="text"]:hover,
+.login-box input[type="password"]:hover {
+  border-color: #b6b4b4;
+}
+
+.login-box input[type="text"]:focus,
+.login-box input[type="password"]:focus {
+  border-color: #ff0000;
+  box-shadow: 0 0 5px rgb(255, 8, 0);
+  outline: none;
+}
+
+.login-box input[type="submit"] {
+  width: 100%;
+  background-color: #ff0000;
+  color: rgb(255, 255, 255);
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.login-box input[type="submit"]:hover {
+  background-color: #cc0000; 
+}
+
+.hover-red:hover {
+  color: red;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
